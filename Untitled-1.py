@@ -1,0 +1,16 @@
+print(" Phạm Viết Thắng", sep=",", end='!')
+print(" 2001202101")
+print(5+10)
+print("5+10")
+print("5+10", "là phép cộng", sep=",")
+print("tên ={1}, Họ = {0}".format(" Thắng", "phạm"))
+a = 5.111299477655003
+print("Gía trị của a là %.5f" %a)
+print(" Gía trị của a là %.2f" %a)
+print(" Họ = {1}, tên ={0}".format(" Minh", "Lê")); print(" Họ = {1}, tên ={0}".format(" Thắng", "Phạm"))
+b=int(4.3)
+print(b)
+a,b,c= 1,2,3
+print(a,b,c)
+x,y,z=int (1.2),int(2.4),int(3.4)
+print(x,y,z)
